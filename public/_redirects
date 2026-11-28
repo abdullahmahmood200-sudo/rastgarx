@@ -1,6 +1,10 @@
-# Old URLs from the previous version of rastgarx.com, sent to the closest
-# current page with a permanent redirect so Google drops the 404s.
+# Old URLs from the previous version of rastgarx.com that have a current
+# equivalent, sent there with a permanent redirect.
 # Cloudflare reads this file from the build output. Format: source destination status
+#
+# Old pages that are no longer used (/for/*, /industries/*, /international/*,
+# /web-development-project?p=..., /ai-voice-project?p=...) are left out on
+# purpose: they return 404, which tells Google they are gone.
 
 # Legal and contact pages
 /privacy-policy                  /privacy/                   301
@@ -9,19 +13,8 @@
 /book-a-demo                     /contact/                   301
 /Book%20a%20Demo                 /contact/                   301
 
-# Old work and project pages
+# Old portfolio pages
 /ad-work                         /marketing/                 301
 /web-development-work            /animated-web-development/  301
-/web-development-project         /animated-web-development/  301
-/Web%20Development%20Project     /animated-web-development/  301
 /al-noor-clinic                  /animated-web-development/  301
 /al-noor-clinic.html             /animated-web-development/  301
-/ai-voice-project                /automations/               301
-
-# Old landing page sections with no direct replacement
-/industries                      /work/                      301
-/industries/*                    /work/                      301
-/for                             /                           301
-/for/*                           /                           301
-/international                   /                           301
-/international/*                 /                           301
