@@ -77,6 +77,8 @@ Google Ads tend to work well for products with clear search demand: electronics,
 
 Many stores run both. Meta Ads create demand with discovery and retargeting. Google Ads capture the people searching for your product or brand.
 
+For a full breakdown of what Meta campaigns cost and how to budget in PKR, read our guide to [Facebook ads cost in Pakistan](/blog/facebook-ads-cost-pakistan).
+
 ## How to tell if your ads are profitable
 
 Ads Manager and Google Ads both report ROAS, or return on ad spend: revenue divided by ad spend. A 4x ROAS means every Rs 1 of ads brought in Rs 4 of sales. It looks like a win, and it can still lose money.

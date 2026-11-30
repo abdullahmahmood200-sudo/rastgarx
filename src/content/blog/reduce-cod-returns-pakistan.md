@@ -119,7 +119,7 @@ Returns quietly raise the cost of every order your ads bring in. Here is a hypot
 | Ad cost per delivered order | Rs 1,111 | Rs 1,429 |
 | Return delivery charges (Rs 250 each) | Rs 2,500 | Rs 7,500 |
 
-Same ads, same spend. The store with 30% returns pays nearly 30% more in ads for every order that is actually paid for, plus three times the return delivery charges.
+Same ads, same spend. The store with 30% returns pays nearly 30% more in ads for every order that is actually paid for, plus three times the return delivery charges. To see how the ad cost per order is built up, read our guide to [Facebook ads cost in Pakistan](/blog/facebook-ads-cost-pakistan).
 
 This is why your break-even ROAS has to include returns. Enter your return costs in the free [break-even ROAS calculator](/break-even-roas) to see the ROAS your ads need to stay profitable, and read our guide to [Meta Ads vs Google Ads for Pakistani stores](/blog/meta-ads-google-ads-marketing-agency-pakistan) for the full picture.
 
