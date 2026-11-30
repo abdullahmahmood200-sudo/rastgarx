@@ -105,6 +105,8 @@ Before hiring a website development company in Pakistan or anywhere else for an 
 - Who owns the website, the domain and the hosting when the project is finished?
 - What is the fixed price, the timeline and the number of revisions, in writing?
 
+For what decides the price and the yearly running costs, read our guide to [website design cost in Pakistan](/blog/website-design-cost-pakistan).
+
 ## Is an animated website right for you?
 
 An animated website is worth it when the motion helps people understand your business and take the next step, and the site stays fast. It is not worth it as decoration.
