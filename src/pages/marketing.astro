@@ -14,11 +14,12 @@ const reels = [
   { name: 'CRM on autopilot', category: 'AI automation ad', file: 'loxvo-crm-autopilot' },
 ];
 
-// Meta Ads results, read from each client's Ads Manager (last 30 days).
+// Meta Ads results, read from each client's Ads Manager.
 const campaigns = [
   {
     name: 'Tradelle',
     category: 'Meta Ads',
+    window: 'Last 30 days',
     period: '22 Oct – 20 Nov 2026',
     shot: 'tradelle-ads-manager',
     body: 'Sales campaigns for Tradelle across three Meta campaigns: two sales campaigns running on daily budgets of Rs2,000 and Rs2,500, plus a conversions campaign. Close to 400,000 impressions turned into 212 sales in one month.',
@@ -32,14 +33,15 @@ const campaigns = [
   {
     name: 'Travel Souq',
     category: 'Travel · Meta Ads',
-    period: '27 Oct – 25 Nov 2026',
+    window: '4 days',
+    period: '7 – 10 Dec 2026',
     shot: 'travel-souq-ads-manager',
-    body: 'A lean test for Travel Souq with an instant lead form and a click-to-message campaign side by side. Messaging won on cost, bringing in conversations at about a third of the price of a form lead.',
+    body: 'Click-to-message campaigns for Travel Souq running next to an instant lead form. In just 4 days, Rs2,441 of ad spend brought in 58 leads, with messaging conversations landing at around Rs41 each.',
     stats: [
-      { value: '10', label: 'Leads & conversations' },
-      { value: 'Rs21', label: 'Per messaging conversation' },
-      { value: 'Rs61', label: 'Per form lead' },
-      { value: '1,159', label: 'Impressions' },
+      { value: '58', label: 'Leads & conversations' },
+      { value: 'Rs41', label: 'Per messaging conversation' },
+      { value: '7,344', label: 'Impressions' },
+      { value: 'Rs2,441', label: 'Ad spend' },
     ],
   },
 ];
@@ -120,8 +122,8 @@ const links = [
                   ))}
                 </dl>
                 <figure class="mk-shot">
-                  <img src={`${base}/${c.shot}.webp`} alt={`Meta Ads Manager results for ${c.name}, last 30 days, ${c.period}`} loading="lazy" decoding="async" />
-                  <figcaption class="work-cat">Last 30 days, {c.period}. Screenshot from Meta Ads Manager.</figcaption>
+                  <img src={`${base}/${c.shot}.webp`} alt={`Meta Ads Manager results for ${c.name}, ${c.window.toLowerCase()}, ${c.period}`} loading="lazy" decoding="async" />
+                  <figcaption class="work-cat">{c.window}, {c.period}. Screenshot from Meta Ads Manager.</figcaption>
                 </figure>
               </article>
             ))}
